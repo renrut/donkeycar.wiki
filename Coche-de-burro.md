@@ -1,1 +1,1 @@
-Welcome to the dunkeycar wiki!
+Hola, bienvenido al coche de burro wiki!
